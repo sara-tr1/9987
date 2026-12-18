@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="مشروع جامعي يستكشف أفكار المستقبل المستوحاة من متحف المستقبل في دبي.">
+<title>الرئيسية | بوابة المستقبل</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="header">
+<div class="container nav-wrap">
+<a class="brand" href="index.html" aria-label="بوابة المستقبل - الرئيسية"><span class="logo" aria-hidden="true"></span><span>بوابة المستقبل<small lang="en">FUTURE / LAB</small></span></a>
+<button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">القائمة ☰</button>
+<nav id="nav" aria-label="التنقل الرئيسي"><a href="index.html" aria-current="page">الرئيسية</a><a href="about.html">عن المتحف</a><a href="contact.html">التواصل والحجز</a></nav>
+<a class="button small nav-cta" href="contact.html">تجربة حجز <span aria-hidden="true">↖</span></a>
+</div>
+</header>
+<main id="main"><section class="hero">
+<div class="container hero-grid">
+<div class="hero-copy">
+<p class="eyebrow"><span class="signal"></span> دبي، الإمارات العربية المتحدة</p>
+<h1>المستقبل<br>يبدأ <em>بفكرة.</em></h1>
+<p class="lead">رحلة رقمية إلى عوالم الغد؛ من استكشاف الفضاء إلى الذكاء الاصطناعي والاستدامة، مستوحاة من متحف المستقبل.</p>
+<div class="actions"><a class="button" href="#experiences">ابدأ الاستكشاف <span aria-hidden="true">↓</span></a><a class="button secondary" href="about.html">تعرّف على المتحف</a></div>
+<div class="hero-stats"><div><b>2022</b><span>افتتاح المتحف</span></div><div><b>03</b><span>عوالم تعليمية</span></div><div><b>2071</b><span>أفق تخيّل المستقبل</span></div></div>
+</div>
+<figure class="hero-visual"><img src="museum.jpg" alt="تصور لمبنى متحف المستقبل ذي الحلقة المعدنية في دبي عند الغروب" width="887" height="443"><figcaption><span>متحف المستقبل / دبي</span><span>تصور فني</span></figcaption></figure>
+</div>
+</section>
+<div class="container"><aside class="notice"><span class="signal"></span><p><strong>تنبيه للزوار:</strong> المتحف مغلق مؤقتًا لتجديد معارضه، ومن المتوقع إعادة افتتاحه في الربع الأول من 2027 وفق الموقع الرسمي. هذا الموقع تعليمي ولا يبيع تذاكر حقيقية.</p><a href="https://museumofthefuture.ae/en/get-help" target="_blank" rel="noopener noreferrer">التفاصيل ↗</a></aside></div>
+<section class="section container" id="experiences">
+<div class="section-head"><div><p class="eyebrow">عوالم المستقبل</p><h2>اختر وجهتك نحو الغد</h2><p class="muted">ثلاث تجارب رقمية تخيّلية. تصفّح بحسب المجال واختر تجربة الحجز.</p></div><div class="filters" aria-label="تصفية التجارب"><button class="filter active" data-category="all" aria-pressed="true">الكل</button><button class="filter" data-category="space" aria-pressed="false">الفضاء</button><button class="filter" data-category="nature" aria-pressed="false">البيئة</button><button class="filter" data-category="tech" aria-pressed="false">التقنية</button></div></div>
+<div class="cards" id="experienceGrid">
+<article class="experience" data-experience="space"><img src="space.jpg" alt="محطة مدارية تخيّلية تطل على الأرض" width="887" height="443" loading="lazy"><div class="card-body"><p class="category">علوم الفضاء</p><h3>بعثة إلى المدار</h3><p>تخيّل الحياة في محطة فضائية وكيف تساعد تقنيات الفضاء على حماية كوكبنا.</p><div class="card-foot"><span><strong>90</strong> د.إ <small>تجريبي</small></span><a href="contact.html?experience=space">اختر التجربة ↗</a></div></div></article>
+<article class="experience" data-experience="nature"><img src="nature.jpg" alt="مختبر نباتات ومستودع تنوع بيولوجي تخيّلي" width="887" height="444" loading="lazy"><div class="card-body"><p class="category">الاستدامة</p><h3>مختبر الحياة</h3><p>استكشف التنوع الحيوي وتخيّل تقنيات حفظ النباتات والموارد الطبيعية للأجيال القادمة.</p><div class="card-foot"><span><strong>70</strong> د.إ <small>تجريبي</small></span><a href="contact.html?experience=nature">اختر التجربة ↗</a></div></div></article>
+<article class="experience" data-experience="tech"><img src="robot.jpg" alt="روبوت مستقبلي في معرض تقني تخيّلي" width="887" height="444" loading="lazy"><div class="card-body"><p class="category">الذكاء الاصطناعي</p><h3>عالم الآلات الذكية</h3><p>تعرّف على دور الروبوتات والأنظمة الذكية في ابتكار حلول لمشكلات الحياة.</p><div class="card-foot"><span><strong>110</strong> د.إ <small>تجريبي</small></span><a href="contact.html?experience=tech">اختر التجربة ↗</a></div></div></article>
+</div><p id="filterStatus" class="sr-only" aria-live="polite"></p>
+</section>
+<section class="section container"><div class="quiz-panel"><div><p class="eyebrow">اختبار سريع</p><h2>اختبر معلوماتك</h2><p>في أي عام افتُتح متحف المستقبل في دبي؟</p></div><form id="quiz" class="quiz-form"><fieldset><legend class="sr-only">اختر سنة الافتتاح</legend><label class="answer"><input type="radio" name="year" value="2019" required> 2019</label><label class="answer"><input type="radio" name="year" value="2022"> 2022</label><label class="answer"><input type="radio" name="year" value="2025"> 2025</label></fieldset><button class="button" type="submit">تحقق من الإجابة</button><p class="feedback" id="quizResult" role="status"></p></form></div></section></main>
+<footer class="footer"><div class="container footer-inner"><div><strong>بوابة المستقبل</strong><p>مشروع جامعي مستقل وغير رسمي. الصور توضيحية مولّدة بالذكاء الاصطناعي.</p></div><a href="https://museumofthefuture.ae/ar" target="_blank" rel="noopener noreferrer">الموقع الرسمي ↗</a><small>Web Page Design • HTML / CSS / JS</small></div></footer>
+</body>
+</html>

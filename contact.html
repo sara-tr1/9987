@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="مشروع جامعي يستكشف أفكار المستقبل المستوحاة من متحف المستقبل في دبي.">
+<title>التواصل والحجز | بوابة المستقبل</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="header">
+<div class="container nav-wrap">
+<a class="brand" href="index.html" aria-label="بوابة المستقبل - الرئيسية"><span class="logo" aria-hidden="true"></span><span>بوابة المستقبل<small lang="en">FUTURE / LAB</small></span></a>
+<button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">القائمة ☰</button>
+<nav id="nav" aria-label="التنقل الرئيسي"><a href="index.html">الرئيسية</a><a href="about.html">عن المتحف</a><a href="contact.html" aria-current="page">التواصل والحجز</a></nav>
+<a class="button small nav-cta" href="contact.html">تجربة حجز <span aria-hidden="true">↖</span></a>
+</div>
+</header>
+<main id="main"><section class="page-intro container"><p class="eyebrow">الحجز والتواصل</p><h1>خطط لتجربتك <em>الرقمية.</em></h1><p class="lead">اختر عالمًا وعدد المشاركين وشاهد الإجمالي يتغير فورًا. الأسعار افتراضية لأغراض المشروع الجامعي.</p></section>
+<section class="container checkout" aria-label="نموذج الحجز التجريبي">
+<form class="form-panel" id="bookingForm">
+<h2>تفاصيل التجربة</h2>
+<label for="experience">التجربة</label>
+<select id="experience" name="experience" required><option value="space">بعثة إلى المدار</option><option value="nature">مختبر الحياة</option><option value="tech">عالم الآلات الذكية</option></select>
+<div class="form-row"><div><label for="guests">عدد المشاركين</label><input id="guests" name="guests" type="number" min="1" max="10" step="1" value="1" required></div><div><label for="package">نوع التجربة</label><select id="package" name="package"><option value="0">عادية</option><option value="25">مميزة (+25 د.إ لكل شخص)</option></select></div></div>
+<label for="name">الاسم (تجريبي)</label><input id="name" name="name" type="text" maxlength="60" placeholder="اسم افتراضي" required>
+<label for="email">البريد الإلكتروني (تجريبي)</label><input id="email" name="email" type="email" placeholder="student@example.com" required>
+<button class="button full" type="submit">إنشاء قسيمة تجريبية</button>
+<p class="muted">لا تستخدم بيانات شخصية حقيقية. لن تُرسل أي معلومات.</p>
+</form>
+<aside class="summary-panel" aria-label="ملخص الحساب">
+<p class="eyebrow">ملخص التجربة</p>
+<h2 id="chosen">بعثة إلى المدار</h2>
+<div class="bill"><div><span>سعر التجربة للشخص</span><strong id="unit">90 د.إ</strong></div><div><span>إضافة الباقة للشخص</span><strong id="extra">0 د.إ</strong></div><div><span>المشاركون</span><strong id="count">1</strong></div><div class="total"><span>الإجمالي التجريبي</span><strong id="total" aria-live="polite">90 د.إ</strong></div></div>
+<div class="receipt" id="receipt" hidden role="status"></div><a href="index.html#experiences" class="text-link">العودة إلى التجارب ←</a>
+</aside>
+</section>
+<section class="section container contact-grid"><div class="contact-info"><p class="eyebrow">بيانات الاتصال الرسمية</p><h2>تواصل مع المتحف</h2><address><p><strong>العنوان</strong><br>متحف المستقبل، شارع الشيخ زايد، دبي، الإمارات العربية المتحدة.</p><p><strong>الهاتف</strong><br><a href="tel:8002071" dir="ltr">800 2071</a></p><p><strong>البريد الإلكتروني</strong><br><a href="mailto:info@museumofthefuture.ae">info@museumofthefuture.ae</a></p></address><a class="text-link" href="https://museumofthefuture.ae/ar/contact-us" target="_blank" rel="noopener noreferrer">صفحة الاتصال الرسمية ↗</a></div>
+<form class="form-panel" id="messageForm"><h2>نموذج مراسلة تجريبي</h2><label for="sender">الاسم</label><input id="sender" name="sender" required maxlength="60" placeholder="اسم تجريبي"><label for="senderEmail">البريد الإلكتروني</label><input id="senderEmail" name="senderEmail" type="email" placeholder="student@example.com" required><label for="subject">الموضوع</label><select id="subject" name="subject" required><option value="information">استفسار عام</option><option value="experience">التجارب التعليمية</option><option value="other">أخرى</option></select><label for="message">الرسالة</label><textarea id="message" name="message" rows="4" required maxlength="500" placeholder="رسالة افتراضية"></textarea><button class="button full" type="submit">تحقق من النموذج</button><p class="feedback" id="messageStatus" role="status"></p></form></section></main>
+<footer class="footer"><div class="container footer-inner"><div><strong>بوابة المستقبل</strong><p>مشروع جامعي مستقل وغير رسمي. الصور توضيحية مولّدة بالذكاء الاصطناعي.</p></div><a href="https://museumofthefuture.ae/ar" target="_blank" rel="noopener noreferrer">الموقع الرسمي ↗</a><small>Web Page Design • HTML / CSS / JS</small></div></footer>
+</body>
+</html>
